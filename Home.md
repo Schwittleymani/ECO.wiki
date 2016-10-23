@@ -16,3 +16,8 @@ http://www.popsci.com/parsey-mcparseface-is-googles-open-language-processor?con=
 ### Textblob ###
 easy helper
 https://textblob.readthedocs.io/en/dev/#
+
+
+## Corpus ##
+large... not free.
+http://corpus.byu.edu/
