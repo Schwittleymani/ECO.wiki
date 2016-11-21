@@ -21,3 +21,6 @@ https://textblob.readthedocs.io/en/dev/#
 ## Corpus ##
 large... not free.
 http://corpus.byu.edu/
+
+### git ###
+https://github.com/paarthneekhara/byteNet-tensorflow
