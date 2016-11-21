@@ -22,5 +22,5 @@ https://textblob.readthedocs.io/en/dev/#
 large... not free.
 http://corpus.byu.edu/
 
-### git ###
+## git repos ##
 https://github.com/paarthneekhara/byteNet-tensorflow
