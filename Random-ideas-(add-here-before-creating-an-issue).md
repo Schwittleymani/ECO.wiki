@@ -8,3 +8,8 @@ add multiple choice part for a variety of answers. creating generative approach 
 * search for interviews on the web / ( or better youtube since its more conversational there, get their captions...) and make a use of q & a patterns 
 
 * twitter / facebook bot https://pypi.python.org/pypi/fbchat/ & https://github.com/bear/python-twitter
+
+* use rasa or some cloud api to generate entities for inputs (place, time, persons, ...)
+ * http://blog.mashape.com/list-of-25-natural-language-processing-apis/
+ * https://cloud.google.com/natural-language/
+ * https://dandelion.eu/semantic-text/entity-extraction-demo/
