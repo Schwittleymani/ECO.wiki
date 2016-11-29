@@ -22,6 +22,7 @@ with this module https://github.com/mrzl/ECO/blob/master/src/python/pdf2text/bat
 
     # example of how to run it
     workon eco_pdf2text
+    pip install -r requirements.txt
     cd /home/marcel/projects/eco/src/python/pdf2text
     python batch_postprocess_text.py --input_path /home/marcel/drive/data/eco/NAIL_DATAFIELD/arts_arthistory_aesthetics/ --output_path /home/marcel/drive/data/eco/NAIL_DATAFIELD_txt/arts_arthistory_aesthetics/
 
