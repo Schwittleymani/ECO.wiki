@@ -3,14 +3,6 @@ trained a RNN with darknet for 50% of the progress (thats when a checkpoint to s
     cd /home/marcel/devel/darknet
     ./darknet rnn train cfg/rnn.train.cfg -file ~/drive/data/eco/NAIL_DATAFIELD_txt/arts_arthistory_aesthetics.txt
 
-data/eco/NAIL_DATAFIELD_txt/arts_arthistory_aesthetics.txt contains
-
-    1627 pdf's
-    1043153 extracted, proper lines of text (only 27% used of overall txts, see statistic below)
-    resulting in 132MB plain text usable for training
-
-![](https://github.com/mrzl/ECO/blob/master/data/images/art_arthistory_aesthetics_statistic.jpg)
-
 i did some test samples with different temperatures:
 
 * temperature 1.0: https://gist.github.com/mrzl/caa152197414780a31129678ebd29deb
