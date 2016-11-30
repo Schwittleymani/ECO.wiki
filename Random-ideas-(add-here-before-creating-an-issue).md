@@ -13,3 +13,7 @@ add multiple choice part for a variety of answers. creating generative approach 
  * http://blog.mashape.com/list-of-25-natural-language-processing-apis/
  * https://cloud.google.com/natural-language/
  * https://dandelion.eu/semantic-text/entity-extraction-demo/
+
+* use text classification in order to find out the topic of what is being typed in (tutorial for 20 newsgroup data classification: http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html )
+
+* 
