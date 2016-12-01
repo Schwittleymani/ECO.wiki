@@ -20,3 +20,5 @@ add multiple choice part for a variety of answers. creating generative approach 
  check which similar words of w1 in m2 are found in m1. add virtual vector based on the distance relations of similar words found in both models
  * if word isn't found in any model search on the web and learn something about the word...
 
+* build some kind of doc2vec & word2vec combination arithmetik
+ * e.g. vec('I like turtles') + vec('art') = 'I like turtles painted by Claude Monet.'
