@@ -18,4 +18,5 @@ add multiple choice part for a variety of answers. creating generative approach 
 
 * how move from one model to another. if word1(w1) is not found in a model1(m1), search it in another m2. if its found else 
  check which similar words of w1 in m2 are found in m1. add virtual vector based on the distance relations of similar words found in both models
+ * if word isn't found in any model search on the web and learn something about the word...
 
