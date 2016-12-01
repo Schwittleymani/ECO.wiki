@@ -16,4 +16,6 @@ add multiple choice part for a variety of answers. creating generative approach 
 
 * use text classification in order to find out the topic of what is being typed in (tutorial for 20 newsgroup data classification: http://scikit-learn.org/stable/tutorial/text_analytics/working_with_text_data.html )
 
-* 
+* how move from one model to another. if word1(w1) is not found in a model1(m1), search it in another m2. if its found else 
+ check which similar words of w1 in m2 are found in m1. add virtual based on the distance relations of similar words found in both models
+
