@@ -8,6 +8,7 @@ add multiple choice part for a variety of answers. creating generative approach 
 * search for interviews on the web / ( or better youtube since its more conversational there, get their captions...) and make a use of q & a patterns 
 
 * twitter / facebook bot https://pypi.python.org/pypi/fbchat/ & https://github.com/bear/python-twitter
+Maybe even the newly available fb messenger platform for chat bots: https://developers.facebook.com/products/messenger/
 
 * use rasa or some cloud api to generate entities for inputs (place, time, persons, ...)
  * http://blog.mashape.com/list-of-25-natural-language-processing-apis/
