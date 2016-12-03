@@ -25,3 +25,5 @@ Maybe even the newly available fb messenger platform for chat bots: https://deve
 
 * build some kind of doc2vec & word2vec combination arithmetik
  * e.g. vec('I like turtles') + vec('art') = 'I like turtles painted by Claude Monet.'
+
+* during the installation, have a real person answer as well.
