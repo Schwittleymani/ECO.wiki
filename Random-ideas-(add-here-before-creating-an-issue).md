@@ -30,3 +30,6 @@ e.g. https://github.com/NaNoGenMo/2016/issues/122
  * e.g. vec('I like turtles') + vec('art') = 'I like turtles painted by Claude Monet.'
 
 * during the installation, have a real person answer as well.
+
+* checkout ross rossgoodwin's stuff https://github.com/rossgoodwin?tab=repositories e.g. https://github.com/NaNoGenMo/2016/issues/122
+... and https://github.com/NaNoGenMo/2016/issues
