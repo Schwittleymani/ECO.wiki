@@ -12,6 +12,9 @@ add multiple choice part for a variety of answers. creating generative approach 
 * twitter / facebook bot https://pypi.python.org/pypi/fbchat/ & https://github.com/bear/python-twitter
 Maybe even the newly available fb messenger platform for chat bots: https://developers.facebook.com/products/messenger/
 
+* checkout ross goodwin's stuff: https://github.com/rossgoodwin?tab=repositories
+e.g. https://github.com/NaNoGenMo/2016/issues/122
+
 * use rasa or some cloud api to generate entities for inputs (place, time, persons, ...)
  * http://blog.mashape.com/list-of-25-natural-language-processing-apis/
  * https://cloud.google.com/natural-language/
