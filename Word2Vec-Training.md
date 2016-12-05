@@ -15,3 +15,21 @@ When training an own Word2Vec model on the wikipedia data:
     2016-12-05 14:24:44,180 : INFO : gram8-plural: 88.2% (875/992)
     2016-12-05 14:24:46,093 : INFO : gram9-plural-verbs: 68.8% (413/600)
     2016-12-05 14:24:46,093 : INFO : total: 78.5% (10430/13279)
+
+When loading the pretrained binary GoogleNews model:
+
+    2016-12-05 14:29:05,299 : INFO : capital-common-countries: 83.6% (423/506)
+    2016-12-05 14:29:09,778 : INFO : capital-world: 82.7% (1144/1383)
+    2016-12-05 14:29:10,172 : INFO : currency: 39.8% (51/128)
+    2016-12-05 14:29:17,550 : INFO : city-in-state: 74.6% (1739/2330)
+    2016-12-05 14:29:18,667 : INFO : family: 90.1% (308/342)
+    2016-12-05 14:29:21,235 : INFO : gram1-adjective-to-adverb: 32.3% (262/812)
+    2016-12-05 14:29:22,426 : INFO : gram2-opposite: 50.5% (192/380)
+    2016-12-05 14:29:26,659 : INFO : gram3-comparative: 91.9% (1224/1332)
+    2016-12-05 14:29:28,882 : INFO : gram4-superlative: 88.0% (618/702)
+    2016-12-05 14:29:31,607 : INFO : gram5-present-participle: 79.8% (694/870)
+    2016-12-05 14:29:35,517 : INFO : gram6-nationality-adjective: 97.1% (1193/1229)
+    2016-12-05 14:29:40,207 : INFO : gram7-past-tense: 66.5% (986/1482)
+    2016-12-05 14:29:43,327 : INFO : gram8-plural: 85.6% (849/992)
+    2016-12-05 14:29:45,620 : INFO : gram9-plural-verbs: 68.9% (484/702)
+    2016-12-05 14:29:45,621 : INFO : total: 77.1% (10167/13190)
