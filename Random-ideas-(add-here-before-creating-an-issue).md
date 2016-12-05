@@ -33,3 +33,7 @@ e.g. https://github.com/NaNoGenMo/2016/issues/122
 
 * checkout ross rossgoodwin's stuff https://github.com/rossgoodwin?tab=repositories e.g. https://github.com/NaNoGenMo/2016/issues/122
 ... and https://github.com/NaNoGenMo/2016/issues
+
+* far out, more like an inspiration
+... GAN for text. constant search, or try to stitch together with tensorflow
+discriminator come from real text, or only real grammar: http://www.iangoodfellow.com/slides/2016-12-04-NIPS.pdf
