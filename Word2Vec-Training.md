@@ -1,0 +1,17 @@
+When training an own Word2Vec model on the wikipedia data:
+
+    2016-12-05 14:24:05,276 : INFO : capital-common-countries: 93.3% (472/506)
+    2016-12-05 14:24:13,336 : INFO : capital-world: 93.6% (2260/2415)
+    2016-12-05 14:24:13,603 : INFO : currency: 9.3% (8/86)
+    2016-12-05 14:24:20,750 : INFO : city-in-state: 75.9% (1719/2265)
+    2016-12-05 14:24:21,966 : INFO : family: 94.2% (358/380)
+    2016-12-05 14:24:24,036 : INFO : gram1-adjective-to-adverb: 32.9% (214/650)
+    2016-12-05 14:24:24,778 : INFO : gram2-opposite: 50.4% (121/240)
+    2016-12-05 14:24:27,941 : INFO : gram3-comparative: 89.2% (885/992)
+    2016-12-05 14:24:29,552 : INFO : gram4-superlative: 69.0% (349/506)
+    2016-12-05 14:24:32,291 : INFO : gram5-present-participle: 61.8% (538/870)
+    2016-12-05 14:24:36,623 : INFO : gram6-nationality-adjective: 97.7% (1339/1371)
+    2016-12-05 14:24:41,062 : INFO : gram7-past-tense: 62.5% (879/1406)
+    2016-12-05 14:24:44,180 : INFO : gram8-plural: 88.2% (875/992)
+    2016-12-05 14:24:46,093 : INFO : gram9-plural-verbs: 68.8% (413/600)
+    2016-12-05 14:24:46,093 : INFO : total: 78.5% (10430/13279)
