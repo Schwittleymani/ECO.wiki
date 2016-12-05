@@ -36,7 +36,7 @@ When loading the pretrained binary GoogleNews model:
 
 ----------
 
-The model which combines the enwiki corpus and our pdf corpus:
+The model which combines the enwiki corpus and our pdf corpus (including invalid sentences):
 
     2016-12-05 18:24:35,822 : INFO : capital-common-countries: 94.5% (478/506)
     2016-12-05 18:24:44,503 : INFO : capital-world: 93.6% (2157/2304)
