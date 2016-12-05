@@ -37,3 +37,8 @@ e.g. https://github.com/NaNoGenMo/2016/issues/122
 * far out, more like an inspiration
 ... GAN for text. constant search, or try to stitch together with tensorflow
 discriminator come from real text, or only real grammar: http://www.iangoodfellow.com/slides/2016-12-04-NIPS.pdf
+
+* learn from other chatbots..
+ dafür gibt schon ein issue oder?
+ unsere chatbots in die welt lassen.. random mit menschen, anderen bots chatten lassen...
+ * http://mashable.com/2016/12/05/microsoft-new-chatbot-zo/?utm_cid=mash-com-Tw-tech-link%23sd613jsnjlqd#bQUakmlaX5q8
