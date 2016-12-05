@@ -33,3 +33,23 @@ When loading the pretrained binary GoogleNews model:
     2016-12-05 14:29:43,327 : INFO : gram8-plural: 85.6% (849/992)
     2016-12-05 14:29:45,620 : INFO : gram9-plural-verbs: 68.9% (484/702)
     2016-12-05 14:29:45,621 : INFO : total: 77.1% (10167/13190)
+
+----------
+
+The model which combines the enwiki corpus and our pdf corpus:
+
+    2016-12-05 18:24:35,822 : INFO : capital-common-countries: 94.5% (478/506)
+    2016-12-05 18:24:44,503 : INFO : capital-world: 93.6% (2157/2304)
+    2016-12-05 18:24:44,745 : INFO : currency: 5.6% (3/54)
+    2016-12-05 18:24:52,773 : INFO : city-in-state: 73.5% (1619/2203)
+    2016-12-05 18:24:54,101 : INFO : family: 96.1% (365/380)
+    2016-12-05 18:24:56,781 : INFO : gram1-adjective-to-adverb: 32.0% (208/650)
+    2016-12-05 18:24:58,046 : INFO : gram2-opposite: 44.1% (135/306)
+    2016-12-05 18:25:01,769 : INFO : gram3-comparative: 91.4% (907/992)
+    2016-12-05 18:25:03,677 : INFO : gram4-superlative: 71.9% (364/506)
+    2016-12-05 18:25:07,128 : INFO : gram5-present-participle: 65.9% (613/930)
+    2016-12-05 18:25:13,206 : INFO : gram6-nationality-adjective: 97.6% (1338/1371)
+    2016-12-05 18:25:19,022 : INFO : gram7-past-tense: 66.6% (936/1406)
+    2016-12-05 18:25:23,023 : INFO : gram8-plural: 88.2% (875/992)
+    2016-12-05 18:25:25,505 : INFO : gram9-plural-verbs: 69.4% (451/650)
+    2016-12-05 18:25:25,505 : INFO : total: 78.9% (10449/13250)
