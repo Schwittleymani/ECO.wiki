@@ -16,7 +16,9 @@ When training an own Word2Vec model on the wikipedia data:
     2016-12-05 14:24:46,093 : INFO : gram9-plural-verbs: 68.8% (413/600)
     2016-12-05 14:24:46,093 : INFO : total: 78.5% (10430/13279)
 
-When loading the pretrained binary GoogleNews model:
+When loading the pretrained binary GoogleNews model
+
+    /mnt/drive/models/GoogleNews-vectors-negative300.bin
 
     2016-12-05 14:29:05,299 : INFO : capital-common-countries: 83.6% (423/506)
     2016-12-05 14:29:09,778 : INFO : capital-world: 82.7% (1144/1383)
@@ -38,6 +40,8 @@ When loading the pretrained binary GoogleNews model:
 
 The model which combines the enwiki corpus and our pdf corpus (including invalid sentences):
 
+    /mnt/drive/data/eco/word2vec_models/wiki_plus_v3_combined.txt_numpy.w2vmodel
+
     2016-12-05 18:24:35,822 : INFO : capital-common-countries: 94.5% (478/506)
     2016-12-05 18:24:44,503 : INFO : capital-world: 93.6% (2157/2304)
     2016-12-05 18:24:44,745 : INFO : currency: 5.6% (3/54)
@@ -55,6 +59,8 @@ The model which combines the enwiki corpus and our pdf corpus (including invalid
     2016-12-05 18:25:25,505 : INFO : total: 78.9% (10449/13250)
 
 The model which combines the enwiki corpus and our pdf corpus (only valid sentences):
+
+    /mnt/drive/data/eco/word2vec_models/wiki_plus_v3_valid_combined.txt_numpy.w2vmodel
 
     2016-12-06 04:16:29,487 : INFO : capital-common-countries: 94.9% (480/506)
     2016-12-06 04:16:38,029 : INFO : capital-world: 93.3% (2202/2359)
