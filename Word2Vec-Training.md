@@ -53,3 +53,21 @@ The model which combines the enwiki corpus and our pdf corpus (including invalid
     2016-12-05 18:25:23,023 : INFO : gram8-plural: 88.2% (875/992)
     2016-12-05 18:25:25,505 : INFO : gram9-plural-verbs: 69.4% (451/650)
     2016-12-05 18:25:25,505 : INFO : total: 78.9% (10449/13250)
+
+The model which combines the enwiki corpus and our pdf corpus (only valid sentences):
+
+    2016-12-06 04:16:29,487 : INFO : capital-common-countries: 94.9% (480/506)
+    2016-12-06 04:16:38,029 : INFO : capital-world: 93.3% (2202/2359)
+    2016-12-06 04:16:38,202 : INFO : currency: 3.7% (2/54)
+    2016-12-06 04:16:46,969 : INFO : city-in-state: 74.2% (1680/2265)
+    2016-12-06 04:16:48,452 : INFO : family: 94.2% (358/380)
+    2016-12-06 04:16:50,742 : INFO : gram1-adjective-to-adverb: 32.8% (213/650)
+    2016-12-06 04:16:51,806 : INFO : gram2-opposite: 43.1% (132/306)
+    2016-12-06 04:16:55,665 : INFO : gram3-comparative: 89.5% (888/992)
+    2016-12-06 04:16:57,604 : INFO : gram4-superlative: 70.0% (354/506)
+    2016-12-06 04:17:01,111 : INFO : gram5-present-participle: 64.3% (559/870)
+    2016-12-06 04:17:07,295 : INFO : gram6-nationality-adjective: 97.4% (1336/1371)
+    2016-12-06 04:17:12,447 : INFO : gram7-past-tense: 62.2% (875/1406)
+    2016-12-06 04:17:16,129 : INFO : gram8-plural: 87.5% (868/992)
+    2016-12-06 04:17:18,373 : INFO : gram9-plural-verbs: 70.3% (422/600)
+    2016-12-06 04:17:18,374 : INFO : total: 78.2% (10369/13257)
