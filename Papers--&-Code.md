@@ -19,6 +19,7 @@ https://arxiv.org/abs/1703.06103
 Knowledge bases play a crucial role in many applications, for example question answering and information retrieval. Despite the great effort invested in creating and maintaining them, even the largest representatives (e.g., Yago, DBPedia or Wikidata) are highly incomplete. We introduce relational graph convolutional networks (R-GCNs) and apply them to two standard knowledge base completion tasks: link prediction (recovery of missing facts, i.e. subject-predicate-object triples) and entity classification (recovery of missing attributes of entities). R-GCNs are a generalization of graph convolutional networks, a recent class of neural networks operating on graphs, and are developed specifically to deal with highly multi-relational data, characteristic of realistic knowledge bases. Our methods achieve competitive results on standard benchmarks for both tasks.
 
 ## Skip-Thought Vectors
+https://papers.nips.cc/paper/5950-skip-thought-vectors.pdf
 https://github.com/tensorflow/models/tree/master/skip_thoughts
 
 
@@ -53,3 +54,9 @@ We consider the general problem of modeling temporal data with long-range depend
 
 ## Power to the People: The Role of Humans in Interactive Machine Learning
 http://www.creativeai.net/posts/4tiq5cPJbWmWuEYgf/power-to-the-people-the-role-of-humans-in-interactive
+
+## Ressource collections:
+# Deep Learning for NLP resources
+https://github.com/andrewt3000/DL4NLP
+# A github page of Neural Network Dialog System Papers
+https://github.com/snakeztc/NeuralDialogPapers
