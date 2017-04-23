@@ -56,7 +56,7 @@ We consider the general problem of modeling temporal data with long-range depend
 http://www.creativeai.net/posts/4tiq5cPJbWmWuEYgf/power-to-the-people-the-role-of-humans-in-interactive
 
 ## Ressource collections:
-# Deep Learning for NLP resources
+### Deep Learning for NLP resources
 https://github.com/andrewt3000/DL4NLP
-# A github page of Neural Network Dialog System Papers
+### A github page of Neural Network Dialog System Papers
 https://github.com/snakeztc/NeuralDialogPapers
