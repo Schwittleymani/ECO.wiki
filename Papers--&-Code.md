@@ -55,6 +55,21 @@ We consider the general problem of modeling temporal data with long-range depend
 ## Power to the People: The Role of Humans in Interactive Machine Learning
 http://www.creativeai.net/posts/4tiq5cPJbWmWuEYgf/power-to-the-people-the-role-of-humans-in-interactive
 
+## Neural Dialogue Generation
+https://github.com/jiweil/Neural-Dialogue-Generation
+
+## Pytorch Recurrent Variational Autoencoder
+https://github.com/analvikingur/pytorch_RVAE
+
+## LSTM language model with CNN over characters
+https://github.com/yoonkim/lstm-char-cnn
+
+## Neural Conversational Model in Torch
+https://github.com/macournoyer/neuralconvo
+
+## End-to-End Generative Dialogue
+https://github.com/michaelfarrell76/End-To-End-Generative-Dialogue
+
 ## Ressource collections:
 ### Deep Learning for NLP resources
 https://github.com/andrewt3000/DL4NLP
