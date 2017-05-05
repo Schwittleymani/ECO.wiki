@@ -70,6 +70,13 @@ https://github.com/macournoyer/neuralconvo
 ## End-to-End Generative Dialogue
 https://github.com/michaelfarrell76/End-To-End-Generative-Dialogue
 
+# Books, thesisys
+
+https://arxiv.org/pdf/1510.00726.pdf
+
+## Learning Vector Representations for Sentences The Recursive Deep Learning Approach
+https://www.illc.uva.nl/Research/Publications/Dissertations/DS-2016-05.text.pdf
+
 ## Ressource collections:
 ### Deep Learning for NLP resources
 https://github.com/andrewt3000/DL4NLP
