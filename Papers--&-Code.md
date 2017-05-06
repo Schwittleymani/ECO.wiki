@@ -1,3 +1,10 @@
+## entity2vec
+https://github.com/MultimediaSemantics/entity2vec
+better implementation of Node2Vec and more features
+
+## Dis-S2V: Discourse Informed Sen2Vec
+https://arxiv.org/pdf/1610.08078.pdf
+
 ## Improved Training of Wasserstein GANs
 https://arxiv.org/abs/1704.00028s
 
