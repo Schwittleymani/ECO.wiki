@@ -1,6 +1,6 @@
 http://wll.opengutenberg.net/
 
-sacred-texts.com
+www.sacred-texts.com
 
 https://www.reddit.com/r/shortscifistories/
 
