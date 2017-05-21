@@ -68,6 +68,12 @@ https://github.com/jiweil/Neural-Dialogue-Generation
 ## Pytorch Recurrent Variational Autoencoder
 https://github.com/analvikingur/pytorch_RVAE
 
+## Variational LSTM-Autoencoder
+https://github.com/cheng6076/Variational-LSTM-Autoencoder
+
+## Neural Variational Document Model
+https://github.com/carpedm20/variational-text-tensorflow
+
 ## LSTM language model with CNN over characters
 https://github.com/yoonkim/lstm-char-cnn
 
